@@ -138,7 +138,7 @@
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjay-aitech&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true" width="100%" alt="GitHub activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjay-aitech&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
